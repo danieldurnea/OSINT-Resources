@@ -3,6 +3,8 @@ Pipl : https://pipl.com/
 
 Check Username : https://checkusernames.com/
 
+UserSearch.com : https://usersearch.com/ - Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid.
+
 Been Verified : https://www.beenverified.com/
 
 DNS Dumpster : https://dnsdumpster.com/
